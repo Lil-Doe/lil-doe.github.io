@@ -14,75 +14,158 @@
             <div class="case-header-main">
                 <div>
                     <p class="case-header-label">THE ODDITIES DEPARTMENT // FILE 001</p>
-                    <h1>Untitled Experiment</h1>
-                    <p class="case-subtitle">A little idea waiting to be explored.</p>
+                    <h1>The Settings ARE the Game</h1>
+                    <p class="case-subtitle">
+                        A small experimental prototype exploring one question: <br>
+                        » What if the settings mattered more than you expected? «
+                    </p>
                 </div>
                 <div class="file-seal" aria-hidden="true"><span>CASE<br>FILE</span><strong>001</strong></div>
             </div>
             <div class="case-header-bottom">
                 <span>RESEARCH LOG // 001</span>
-                <span class="status status-unfiled">UNFILED</span>
+                <span class="status status-unfiled">PROTOTYPE</span>
             </div>
         </header>
 
-        <div class="case-board">
+        <div class="case-board case-board-001">
         <figure class="artifact artifact-photo span-8 tilt-left taped">
-            <div class="artifact-topline"><span>VISUAL RECORD // 001</span><span>IMAGE SLOT</span></div>
+            <div class="artifact-topline"><span>VISUAL RECORD // 001</span><span>DESIGN SKETCH</span></div>
             <div class="media-window media-wide">
-                <div class="media-placeholder">
-                    <strong>ADD IMAGE HERE</strong>
-                    <span>PNG / JPG / GIF</span>
+                <div class="mechanic-diagram">
+                    <div class="diagram-start">
+                        SETTINGS MENU
+                    </div>
+
+                    <div class="diagram-arrow">↓</div>
+
+                    <div class="diagram-controls">
+                        <div>BRIGHTNESS</div>
+                        <div>VOLUME</div>
+                    </div>
+
+                    <div class="diagram-arrow">↓</div>
+
+                    <div class="diagram-end">
+                        SOLVE THE PUZZLE
+                    </div>
                 </div>
             </div>
-            <figcaption>first look at the experiment</figcaption>
+            <figcaption>turning settings into mechanics</figcaption>
         </figure>
         <aside class="artifact artifact-note note-pink span-4 tilt-right shift-down">
-            <p class="note-label">MARGIN NOTE // OPTIONAL</p>
-            <p class="note-text">idea in progress...</p>
-            <p class="note-footer">Replace this, move it, or delete the entire note.</p>
+            <p class="note-label">SIDE NOTE // COURSEWORK</p>
+            <p class="note-text">
+                accessibility<br>
+                ⇝ mechanics
+            </p>
+            <p class="note-footer">In our university module, we explored accessibility and how settings can support players. It made me wonder: what else could settings do?</p>
         </aside>
-        <section class="entry span-7 tilt-soft" data-label="ORIGIN" id="idea">
+        <section class="entry span-7 tilt-soft taped" data-label="ORIGIN" id="idea">
             <h2>The Idea</h2>
-            <p>What sparked this project? What did I want to explore or make?</p>
-            <p>Replace these questions with your own concept.</p>
+            <p>I wanted to experiment with something that exists in almost every game: the options menu.</p>
+            <p>What if familiar settings like brightness and volume were no longer just background controls, but actual gameplay mechanics?</p>
         </section>
+
+        <!--
         <figure class="artifact artifact-polaroid span-5 tilt-right tape-corner shift-down">
             <div class="media-window media-square">
                 <div class="media-placeholder"><strong>MINI IMAGE // 001</strong><span>YOUR SCREENSHOT OR SKETCH</span></div>
             </div>
             <figcaption>concept sketch / 01</figcaption>
         </figure>
+        -->
         <section class="entry entry-cream span-5 tilt-left" data-label="DETAILS" id="details">
+
+            <span class="tape-strip tape-left" aria-hidden="true"></span>
+            <span class="tape-strip tape-right" aria-hidden="true"></span>
+
             <h2>Project Details</h2>
             <ul class="detail-list">
-                <li><span>ROLE</span><span>[Your contribution]</span></li>
-                <li><span>TOOLS</span><span>[Software / materials]</span></li>
-                <li><span>DURATION</span><span>[Time spent]</span></li>
-                <li><span>TYPE</span><span>[Prototype / concept / game]</span></li>
+                <li><span>ROLE</span><span>Game Design, Art & Implementation</span></li>
+                <li><span>TOOLS</span><span>Godot 4.7 / GDScript</span></li>
+                <li><span>TYPE</span><span>2D Point-and-Click Puzzle</span></li>
+                <li><span>SCOPE</span><span>Single-Room Prototype</span></li>
             </ul>
         </section>
         <section class="entry span-7 tilt-right taped shift-small" data-label="PROCESS" id="process">
             <h2>The Process</h2>
-            <p>Collect your sketches, prototypes, tests and iterations here.</p>
-            <p>Use the photo and video slots around this entry to show how the idea changed.</p>
+            <div class="process-stamp" aria-hidden="true">
+                REVISED<br>
+                ATTEMPT 02
+            </div>
+            <h3>01 // The First Attempt</h3>
+            <p>
+                At first, I wanted to rush through building the room
+                to get to what interested me most: the mechanics.
+            </p>
+            <p>
+                I tried to follow the familiar advice of
+                "make it work first, make it pretty later",
+                but ended up skipping too much.
+                Even when the mechanics worked, the room felt
+                too empty and unfinished for them to feel satisfying.
+            </p>
+
+            <h3>02 // A Fresh Start</h3>
+            <p>
+                The next day, I decided to start over.
+                Instead of rushing into the mechanics,
+                I focused on building a convincing room first.
+            </p>
+            <p>
+                I split the development into three stages:
+                creating the room, implementing the mechanics,
+                polishing the visuals at the end.
+                ⇝ This gave me a much clearer direction.
+            </p>
+
+            <p class="process-scribble">
+                ⤷ should've started here...
+            </p>
+
+            <h3>03 // Keeping the Scope Small</h3>
+            <p>
+                The concept offered many possibilities beyond brightness
+                and volume. For example, I considered using the UI itself
+                as a mechanic, such as resizing a panel to reveal
+                something hidden behind it.
+            </p>
+            <p>
+                I still had other ideas i wanted to try, especially with the UI itself. 
+                I was tempted to add them too, but I had already restarted the project once 
+                and didn't want to get lost in even more features. So I stuck with brightness 
+                and volume for now. I was curious whether just those two could make the 
+                settings feel like an actual part of the game.
+            </p>
+
+            <p class="process-scribble scope-note">
+                ⤷ maybe another experiment? ☺
+            </p>
+
+
         </section>
         <figure class="artifact artifact-polaroid span-4 tilt-left">
-            <div class="media-window media-square">
-                <div class="media-placeholder"><strong>MINI IMAGE // 002</strong><span>YOUR SCREENSHOT OR SKETCH</span></div>
+            <div class="media-window media-cinema">
+                <img
+                    class="media-file"
+                    src="assets/project-001-room.png"
+                    alt="Screenshot of the single-room puzzle prototype"
+                >
             </div>
-            <figcaption>prototype snapshot</figcaption>
+            <figcaption>prototype screenshot</figcaption>
         </figure>
-        <section class="entry span-8 tilt-right" data-label="DECISIONS" id="decisions">
+        <section class="entry span-8 tilt-right" data-label="DECISIONS" id="decisions" hidden>
             <h2>Design Decisions</h2>
             <p>Which choices shaped the experience? Why did you make them?</p>
             <p>This whole section is optional.</p>
         </section>
-        <section class="entry span-7 tilt-left tape-corner" data-label="REFLECTION" id="learned">
+        <section class="entry span-7 tilt-left tape-corner" data-label="REFLECTION" id="learned" hidden>
             <h2>What I Learned</h2>
             <p>What worked, what failed, and what would you do differently?</p>
             <p>A small, honest takeaway is enough.</p>
         </section>
-        <figure class="artifact artifact-video span-5 tilt-right shift-small">
+        <figure class="artifact artifact-video span-5 tilt-right shift-small" hidden>
             <div class="artifact-topline"><span>VISUAL RECORD // 002</span><span>VIDEO SLOT</span></div>
             <div class="media-window media-cinema">
                 <div class="media-placeholder">
@@ -94,13 +177,26 @@
         </figure>
         <section class="entry span-8 tilt-left" data-label="LINKS" id="explore">
             <h2>Try It / Explore</h2>
-            <p>Add a playable build, repository, download or devlog here.</p>
-            <p>Only add real links once you have them.</p>
+            <p>
+                <a href="https://lildoe.itch.io/the-settings-are-the-game"
+                target="_blank"
+                rel="noopener noreferrer">
+                    ↗ PLAY THE PROTOTYPE
+                </a>
+            </p>
         </section>
         <aside class="artifact artifact-note  span-4 tilt-right shift-down">
-            <p class="note-label">MARGIN NOTE // OPTIONAL</p>
-            <p class="note-text">it worked. somehow.</p>
-            <p class="note-footer">Replace this, move it, or delete the entire note.</p>
+            <p class="note-label">LESSON LEARNED // 001</p>
+
+            <p class="note-text">
+                "make it work first ...<br>
+                make it prettier later."
+            </p>
+
+            <p class="note-footer">
+                The mechanics worked, but something was missing, the room still felt empty.
+                Polish can wait - a convincing visual foundation can't ._.
+            </p>
         </aside>
         </div>
 

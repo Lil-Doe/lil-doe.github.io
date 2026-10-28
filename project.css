@@ -80,9 +80,10 @@
 
 .case-header h1 {
     margin: 0 0 12px;
-    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-family: 'Splendid 66', monospace;
+    font-weight: 400;
+    -webkit-text-stroke: 1.1px currentColor;
     font-size: clamp(46px, 6.9vw, 91px);
-    font-weight: 700;
     line-height: .89;
     overflow-wrap: anywhere;
 }
@@ -90,7 +91,8 @@
 .case-subtitle {
     margin: 20px 0 0;
     max-width: 560px;
-    font-size: 12px;
+    font-size: 15px;
+    font-weight: 400;
     line-height: 1.8;
 }
 
@@ -200,14 +202,17 @@
 
 .entry h2 {
     margin: 0 0 15px;
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: clamp(34px, 4vw, 49px);
-    line-height: 1;
+    font-family: 'Splendid 66', monospace;
+    font-weight: 400;
+    -webkit-text-stroke: 0.5px currentColor;
+    font-size: clamp(30px, 3.2vw, 40px);
+    line-height: 1.15;
 }
 
 .entry p,
 .entry li {
-    font-size: 12px;
+    font-size: 14px;
+    font-weight: 400;
     line-height: 1.85;
 }
 
@@ -369,10 +374,11 @@
 
 .note-footer {
     margin: 21px 0 0;
-    font-size: 9px;
-    line-height: 1.6;
-    letter-spacing: .7px;
-    color: #785a59;
+    font-family: 'Reenie Beanie', cursive;
+    font-size: 26px;
+    line-height: 1.4;
+    letter-spacing: 0;
+    color: #684b54;
 }
 
 .taped::after {
@@ -472,4 +478,206 @@
     .project-page .artifact,
     .project-page .case-back,
     .project-page .case-nav a { transition: none; }
+}
+
+/* Projekt 001 -> Mechanic Diagram */
+
+.mechanic-diagram {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 12px;
+    box-sizing: border-box;
+
+    background:
+    repeating-linear-gradient(
+        to bottom,
+        rgba(104, 85, 91, 0.08) 0px,
+        rgba(104, 85, 91, 0.08) 1px,
+        transparent 1px,
+        transparent 27px
+    ),
+    #e8dfd2;
+
+    color: #3a2731;
+    font-family: 'Indie Flower', cursive;
+    font-size: clamp(17px, 2vw, 22px);
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.diagram-start,
+.diagram-end {
+    width: 88%;
+    max-width: 490px;
+    padding: 14px 10px;
+
+    border: 1.6px solid #8a6772;
+    background: transparent; 
+}
+
+.diagram-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 96%;
+    max-width: 590px;
+}
+
+.diagram-controls > div {
+    padding: 14px 8px;
+    border: 1.6px dashed #8a6772;
+    background: rgba(255,255,255,0.2);
+}
+
+.diagram-arrow {
+    color: #964d68;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.diagram-start {
+    transform: rotate(-0.6deg);
+}
+
+.diagram-controls > div:first-child {
+    transform: rotate(-0.5deg);
+}
+
+.diagram-controls > div:last-child {
+    transform: rotate(0.4deg);
+}
+
+.diagram-end {
+    transform: rotate(-0.4deg);
+}
+
+/* PROJECT 001 -> TAPE VARIATIONS */
+
+
+.case-board-001 #details .tape-strip {
+    position: absolute;
+    top: -12px;
+    width: 76px;
+    height: 24px;
+
+    background: rgba(234, 217, 197, 0.75);
+    border: 1px solid rgba(100, 74, 68, 0.16);
+
+    pointer-events: none;
+    z-index: 3;
+}
+
+.case-board-001 #details .tape-left {
+    left: -20px;
+    transform: rotate(-35deg);
+}
+
+.case-board-001 #details .tape-right {
+    right: -20px;
+    transform: rotate(35deg);
+}
+
+/* The Idea: smaller, off-center tape */
+
+.case-board-001 #idea.taped::after {
+    left: 20%;
+    top: -12px;
+    width: 70px;
+    transform: rotate(-10deg);
+}
+
+/* PROJECT 001 — LOWER LAYOUT */
+
+.case-board-001 > .artifact-note:not(.note-pink) {
+    order: 5;
+}
+
+.case-board-001 > .artifact-polaroid {
+    order: 6;
+}
+
+.case-board-001 > #process {
+    order: 7;
+}
+
+.case-board-001 > #explore {
+    order: 8;
+}
+
+@media (min-width: 901px) {
+
+    .case-board-001 > .artifact-note:not(.note-pink) {
+        grid-column: span 4;
+        margin-top: 30px !important;
+        left: 28px;
+        z-index: 2;
+    }
+
+    .case-board-001 > .artifact-polaroid {
+        grid-column: span 8;
+        left: -10px;
+        z-index: 1;
+    }
+
+    .case-board-001 > #process {
+        grid-column: span 12;
+        margin-top: 20px !important;
+    }
+
+    .case-board-001 > #explore {
+        grid-column: span 12;
+        margin-top: 40px;
+    }
+}
+
+
+.case-board-001 #process h3 {
+    margin: 30px 0 14px;
+    padding-bottom: 10px;
+
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: #90516a;
+
+    border-bottom: 1px dashed #b69b9b;
+}
+
+.case-board-001 #process p {
+    max-width: 92ch;
+}
+
+@media (min-width: 901px) {
+    .case-board-001 > #process {
+        width: 85%;
+        justify-self: center;
+    }
+}
+
+
+.case-board-001 #process p.process-scribble {
+    width: fit-content;
+    max-width: 100%;
+    margin: 8px 5% 22px auto;
+
+    font-family: 'Reenie Beanie', cursive;
+    font-size: 30px;
+    line-height: 1.2;
+    color: #9c526d;
+
+    transform: rotate(-5deg);
+}
+
+.case-board-001 #process p.scope-note {
+    margin: 12px auto 0 8%;
+    font-size: 28px;
+    transform: rotate(4deg);
 }

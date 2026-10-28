@@ -1,5 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Cormorant+Garamond:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap');
+@font-face {
+    font-family: 'Another Typewriter';
+    src: url('Fonts/another-typewriter/atwriter.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Splendid 66';
+    src: url('Fonts/splendid-66/SplendidN.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'RM Typerighter Old';
+    src: url('Fonts/rm-typerighter-old/rm_typerighter_old.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
 
 body {
     margin: 0;
@@ -531,7 +551,8 @@ body {
 }
 
 .experiment-image {
-    min-height: 220px;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
 
     background-color: #211827;
     color: #8c7d91;
@@ -899,4 +920,100 @@ body {
         flex-wrap: wrap;
     }
 
+}
+
+
+.case-board-001 > * {
+    order: 10;
+}
+
+.case-board-001 > .artifact-photo:first-child {
+    order: 1;
+}
+
+.case-board-001 > #details {
+    order: 2;
+}
+
+.case-board-001 > #idea {
+    order: 3;
+}
+
+.case-board-001 > .note-pink {
+    order: 4;
+    margin-top: 0 !important;
+}
+
+@media (min-width: 901px) {
+    .case-board-001 > .artifact-photo:first-child {
+        grid-column: span 7;
+    }
+
+    .case-board-001 > .note-pink {
+        grid-column: span 5;
+    }
+}
+
+@media (min-width: 621px) and (max-width: 900px) {
+    .case-board-001 > #details,
+    .case-board-001 > .note-pink {
+        grid-column: span 6;
+    }
+}
+
+
+@media (min-width: 901px) {
+
+    .case-board-001 > #idea {
+        width: calc(100% + 25px);
+        position: relative;
+        z-index: 1;
+    }
+
+    .case-board-001 > .note-pink {
+        margin-top: -110px !important;
+        position: relative;
+        left: -40px;
+        z-index: 2;
+    }
+
+}
+
+
+.case-board-001 #process .process-stamp {
+    position: absolute;
+    top: 38px;
+    right: 45px;
+
+    padding: 12px 15px;
+
+    border: 3px double #a35d64;
+    color: #a35d64;
+
+    font-family: 'Special Elite', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+    letter-spacing: 1px;
+
+    transform: rotate(12deg);
+    opacity: 0.7;
+}
+
+@media (max-width: 620px) {
+    .case-board-001 #process .process-stamp {
+        display: none;
+    }
+}
+
+
+.experiment-card:first-child .experiment-image {
+    min-height: 0;
+    overflow: hidden;
+}
+
+.experiment-card:first-child .experiment-image img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
