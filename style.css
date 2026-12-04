@@ -1007,13 +1007,18 @@ body {
 }
 
 
-.experiment-card:first-child .experiment-image {
+.experiment-card {
+    min-width: 0;
+}
+
+.experiment-card .experiment-image {
     min-height: 0;
     overflow: hidden;
 }
 
-.experiment-card:first-child .experiment-image img {
+.experiment-card .experiment-image img {
     display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
 }
