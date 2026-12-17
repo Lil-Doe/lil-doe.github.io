@@ -162,7 +162,7 @@ body {
     color: #1f1716;
     border: 1px solid #ab9b8b;
 
-    box-shadow: 12px 14px 18px rgba(0, 0, 0, 0.55);
+    box-shadow: 8px 12px 24px rgba(0, 0, 0, 0.45);
 
     transform: rotate(3deg);
 
@@ -174,7 +174,7 @@ body {
 .archive-cover:hover {
     transform: rotate(-1deg) scale(1.02);
 
-    box-shadow: 16px 20px 24px rgba(0, 0, 0, 0.6);
+    box-shadow: 12px 16px 30px rgba(0, 0, 0, 0.5);
 }
 
 .archive-cover::before {
@@ -482,6 +482,42 @@ body {
     background-color: #b9adb9;
 }
 
+.status-with-scribble {
+    position: relative;
+    overflow: visible;
+}
+
+.status-scribble {
+    position: absolute;
+    bottom: -15px;
+    right: -12px;
+
+    font-family: 'Caveat', cursive;
+    font-size: 20px;
+    line-height: 1;
+    color: #913e5d;
+
+    transform: rotate(-8deg);
+    text-transform: none;
+    letter-spacing: 0;
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.scope-scribble {
+    display: inline-block;
+    margin-left: 5px;
+    font-family: "Caveat", cursive;
+    font-size: 1.05rem;
+    color: #b86a88;
+    transform: rotate(-2deg);
+    opacity: 0.95;
+    white-space: nowrap;
+    position: relative;
+    top: 5px;
+}
+
 .experiment-summary {
     margin: 0 0 18px;
 
@@ -505,34 +541,22 @@ body {
 
 .experiment-card:nth-child(1) {
     transform: rotate(-1deg);
-
-    box-shadow:
-        16px 16px 0 #2a1d31,
-        20px 22px 20px rgba(0, 0, 0, 0.35);
+    box-shadow: 8px 10px 22px rgba(0, 0, 0, 0.4);
 }
 
 .experiment-card:nth-child(2) {
     transform: rotate(0.8deg);
-
-    box-shadow:
-        14px 18px 0 #241b2d,
-        18px 24px 20px rgba(0, 0, 0, 0.35);
+    box-shadow: 8px 10px 22px rgba(0, 0, 0, 0.4);
 }
 
 .experiment-card:nth-child(3) {
     transform: rotate(-0.7deg);
-
-    box-shadow:
-        18px 14px 0 #302338,
-        22px 20px 20px rgba(0, 0, 0, 0.35);
+    box-shadow: 8px 10px 22px rgba(0, 0, 0, 0.4);
 }
 
 .experiment-card:hover {
     transform: translateY(-10px) rotate(0deg);
-
-    box-shadow:
-        12px 22px 0 #302238,
-        16px 28px 25px rgba(0, 0, 0, 0.5);
+    box-shadow: 10px 18px 30px rgba(0, 0, 0, 0.5);
 }
 
 .experiment-card:nth-child(1)::before {
@@ -578,41 +602,36 @@ body {
 
 .archive-bottom {
     display: grid;
-    grid-template-columns: 1.45fr 1fr;
-    gap: 28px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 50px;
 
-    padding: 80px 40px 120px;
+    padding: 80px 40px 100px;
+    box-sizing: border-box;
     border-top: 1px solid #3a2d40;
 }
 
 .about {
     display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 24px;
-    align-items: center;
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 2.4fr)
+        minmax(0, 1fr);
 
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 20px 10px;
+    gap: 30px;
+    align-items: start;
     min-width: 0;
-    padding: 28px;
-
-    background-color: #1c1523;
-    border: 1px solid #6f5978;
 }
 
 .about-image {
-    min-height: 420px;
-
-    background-color: #211827;
-    border: 1px solid #6f5978;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    color: #8c7d91;
-    font-size: 10px;
-    letter-spacing: 2px;
-
-    transform: rotate(-1deg);
+    min-width: 0;
+    margin-top: 45px;
 }
 
 .research-card {
@@ -632,8 +651,7 @@ body {
     color: #241b1d;
     border: 1px solid #a99484;
 
-    box-shadow: 8px 10px 0 #3e2e42,
-                12px 16px 16px rgba(0, 0, 0, 0.35);
+    box-shadow: 8px 12px 22px rgba(0, 0, 0, 0.4);
 
     transform: rotate(3deg);
 }
@@ -693,17 +711,22 @@ body {
 }
 
 .about-content {
-    max-width: 600px;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
     box-sizing: border-box;
 
+    margin-left: 0;
     padding: 36px;
 
     background-color: #1c1523;
     border: 1px solid #6f5978;
 
-    box-shadow: 12px 12px 0 #302238;
+    box-shadow: 8px 10px 20px rgba(0, 0, 0, 0.35);
 
     transform: rotate(0.5deg);
+    position: relative;
+    z-index: 2;
 }
 
 .about-label {
@@ -727,13 +750,16 @@ body {
 
 .contact {
     min-width: 0;
-    padding: 32px;
-
-    display: grid;
-    grid-template-rows: auto 1fr auto auto;
+    width: 100%;
+    max-width: 900px;
+    box-sizing: border-box;
+    justify-self: center;
+    padding: 25px 35px;
 
     background-color: #211827;
     border: 1px solid #6f5978;
+
+    text-align: center;
 }
 
 .contact-label {
@@ -777,6 +803,9 @@ body {
 .contact p {
     max-width: 600px;
 
+    margin-left: auto;
+    margin-right: auto;
+
     line-height: 1.8;
 }
 
@@ -787,6 +816,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 28px;
+    justify-content: center;
 
     border-top: 1px solid #6f5978;
 
@@ -967,3 +997,410 @@ body {
     right: 4%;
     transform: rotate(-12deg);
 }
+
+/* REFLECTION — DOODLES */
+
+.reflection-stars-lila {
+    position: absolute;
+    width: 75px;
+    height: auto;
+    top: 5px;
+    right: -15px;
+    transform: rotate(12deg);
+    pointer-events: none;
+    z-index: 4;
+}
+
+.reflection-stars-gold {
+    position: absolute;
+    width: 55px;
+    height: auto;
+    bottom: 1px;
+    left: -3px;
+    transform: rotate(-12deg);
+    pointer-events: none;
+    z-index: 4;
+}
+
+/* AI TRANSPARENCY NOTE */
+
+.ai-note {
+    position: relative;
+    box-sizing: border-box;
+    width: calc(100% - 60px);
+    max-width: 760px;
+    margin: 0 auto 100px;
+    padding: 35px 45px 55px;
+
+    background-color: #e0d2bf;
+    background-image: repeating-linear-gradient(
+        0deg,
+        transparent 0 25px,
+        rgba(100, 75, 60, .08) 25px 26px
+    );
+
+    color: #45332e;
+    border: 1px solid #b5a08e;
+    box-shadow: 7px 10px 20px rgba(0,0,0,.4);
+
+    transform: rotate(-1.5deg);
+}
+
+.ai-note .ai-note-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #9e5369;
+    margin: 0 0 15px;
+}
+
+.ai-note h2 {
+    font-family: 'Caveat', cursive;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: normal;
+    color: #913e5d;
+    margin: 0 65px 30px 0;
+}
+
+.ai-note p {
+    font-size: 15px;
+    line-height: 1.85;
+    margin: 0 0 15px;
+}
+
+/* AI NOTE - DOODLES */
+
+.ai-note::before {
+    content: "";
+    position: absolute;
+    top: -18px;
+    left: 25px;
+    width: 13px;
+    height: 45px;
+
+    border: 3px solid #a6a1a3;
+    border-bottom-color: transparent;
+    border-radius: 12px;
+    box-shadow: 1px 1px 2px #665e63;
+
+    transform: rotate(-12deg);
+    pointer-events: none;
+}
+
+.ai-note-title {
+    position: relative;
+    display: inline-block;
+}
+
+.ai-note-title::after {
+    content: "";
+    position: absolute;
+    left: -5%;
+    bottom: -20px;
+    width: 110%;
+    height: 45px;
+
+    background: url("assets/Doodles/underlinelila.png")
+                center / 100% 100% no-repeat;
+
+    transform: rotate(-3deg);
+    pointer-events: none;
+}
+
+.ai-exclamation-pink,
+.ai-exclamation-lila,
+.ai-stars,
+.ai-heart {
+    position: absolute;
+    height: auto;
+    pointer-events: none;
+}
+
+.ai-exclamation-pink {
+    width: 50px;
+    top: 25px;
+    right: 45px;
+    transform: rotate(-15deg);
+}
+
+.ai-exclamation-lila {
+    width: 32px;
+    top: 15px;
+    right: 15px;
+    transform: rotate(18deg);
+}
+
+.ai-stars {
+    width: 75px;
+    bottom: 8px;
+    right: 50px;
+    transform: rotate(-12deg);
+}
+
+.ai-heart {
+    width: 35px;
+    bottom: 15px;
+    right: 15px;
+    transform: rotate(15deg);
+}
+
+@media (max-width: 620px) {
+    .ai-note {
+        padding: 30px 22px 55px;
+        transform: rotate(-0.5deg);
+    }
+}
+
+.ai-note .ai-note-scribble {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    line-height: 1.2;
+    color: #913e5d;
+    text-align: right;
+    transform: rotate(-3deg);
+    margin: 25px 10px 15px;
+}
+
+.ai-happy {
+    display: inline-block;
+    width: 60px;
+    height: auto;
+    margin-left: 8px;
+    vertical-align: middle;
+    transform: rotate(12deg);
+    pointer-events: none;
+}
+
+
+/* ABOUT ME - PERSONAL NOTE */
+
+
+.personal-note-stack {
+    position: relative;
+    width: min(100%, 430px);
+    margin-top: -50px;
+    min-width: 0;
+}
+
+.personal-note {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 380px;
+    min-width: 0;
+    margin: 65px 0 0 -45px;
+    padding: 28px 25px 30px;
+
+    background-color: #d8b7b7;
+    background-image: repeating-linear-gradient(
+        0deg,
+        transparent 0 24px,
+        rgba(125,94,78,.09) 25px 26px
+    );
+
+    color: #684b54;
+    border: 1px solid #b8919b;
+    box-shadow: 5px 8px 16px rgba(0,0,0,.4);
+
+    transform: translateX(-32px) rotate(-8deg);
+    z-index: 3;
+}
+
+.personal-note .personal-note-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #845468;
+    margin: 0 0 12px;
+}
+
+.personal-note h3 {
+    font-family: 'Caveat', cursive;
+    font-size: 30px;
+    font-weight: normal;
+    line-height: 1.1;
+    color: #913e5d;
+    margin: 0 0 18px;
+}
+
+.personal-note ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.personal-note li {
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.personal-note li::before {
+    content: "♡";
+    color: #913e5d;
+    margin-right: 10px;
+}
+
+.personal-note .personal-note-scribble {
+    font-family: 'Caveat', cursive;
+    font-size: 21px;
+    line-height: 1.1;
+    color: #913e5d;
+    margin: 20px 30px 0 0;
+    transform: rotate(-3deg);
+}
+
+.personal-note::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: 40px;
+    width: 13px;
+    height: 45px;
+
+    border: 3px solid #a6a1a3;
+    border-bottom-color: transparent;
+    border-radius: 12px;
+    box-shadow: 1px 1px 2px #665e63;
+
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+.personal-note-cat {
+    position: absolute;
+    width: 70px;
+    top: 10px;
+    right: 12px;
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+.personal-note-heart {
+    position: absolute;
+    width: 35px;
+    bottom: 8px;
+    right: 10px;
+    transform: rotate(-12deg);
+    pointer-events: none;
+}
+
+.pet-polaroid {
+    position: absolute;
+    box-sizing: border-box;
+    left: -260px;
+    top: 100px;
+    width: 220px;
+    margin: 0;
+    padding: 12px 12px 42px;
+
+    background: #f2ece4;
+    border: 1px solid #b5a08e;
+    box-shadow: 5px 8px 18px rgba(0,0,0,.35);
+
+    transform: translate(-120px, -85px) rotate(-7deg);
+    transition: transform .7s ease,
+            clip-path .7s ease,
+            visibility 0s .7s;
+
+    visibility: hidden;
+    z-index: 1;
+    clip-path: inset(25% 0 0 0);
+}
+
+.personal-note-stack.is-open .pet-polaroid {
+    visibility: visible;
+    transform: translate(310px, 240px) rotate(6deg);
+    transition: transform .7s ease,
+            clip-path .7s ease,
+            visibility 0s;
+    clip-path: inset(0);
+}
+
+
+
+.pet-polaroid img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.pet-polaroid figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 11px;
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 24px;
+    color: #6f5b57;
+}
+
+@media (max-width: 800px) {
+    .personal-note-stack {
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    .personal-note {
+        width: 100%;
+        margin: 0;
+        transform: rotate(2deg);
+    }
+
+    .pet-polaroid {
+        position: relative;
+        left: 35%;
+        top: 65px;
+        width: min(100%, 240px);
+        margin: 0 auto;
+        transform: rotate(-3deg);
+    }
+}
+
+@media (max-width: 1100px) {
+    .about {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 2.4fr)
+            minmax(0, 1fr);
+        padding: 10px;
+        gap: 35px;
+    }
+
+    .personal-note {
+        width: min(100%, 400px);
+        margin: 15px auto;
+    }
+
+    .about-image {
+        margin-top: 0;
+    }
+}
+
+.pet-pull-tab {
+    display: block;
+    padding: 10px 20px;
+    position: absolute;
+    bottom: -115px;
+    left: -175px;
+    margin: 0;
+    z-index: 1;
+
+    background: #eee5d8;
+    border: 1px solid #b5a08e;
+    box-shadow: 3px 4px 10px rgba(0,0,0,.25);
+
+    font-family: 'Caveat', cursive;
+    font-size: 23px;
+    color: #913e5d;
+
+    transform: rotate(4deg);
+    cursor: pointer;
+
+    transition: transform .25s ease;
+}
+
+.pet-pull-tab:hover {
+    transform: translateY(4px) rotate(2deg);
+}
+
+

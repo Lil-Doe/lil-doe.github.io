@@ -6,6 +6,7 @@
     <title>Case File 002 // Lil Doe</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="project.css">
+    <link rel="icon" type="image/png" href="assets/Doodles/cat.png">
 </head>
 <body class="project-page">
     <main class="case-file">
@@ -31,7 +32,10 @@
             </div>
             <div class="case-header-bottom">
                 <span>LEVEL DESIGN CASE STUDY</span>
-                <span class="status status-unfiled">IN PROGRESS</span>
+                <span class="status status-stable status-with-scribble">
+                    COMPLETED
+                    <span class="status-scribble">somewhat</span>
+                </span>
             </div>
             <div class="header-star-stickers" aria-hidden="true">
                 <img class="header-star star-lila-1"
@@ -55,11 +59,16 @@
                     <span>GAMEPLAY RECORD // 001</span>
                     <span>SHORT PREVIEW</span>
                 </div>
-                <div class="media-window media-wide">
-                    <div class="media-placeholder">
-                        <strong>GAMEPLAY PREVIEW</strong>
-                        <span>10-15 SECOND VIDEO</span>
-                    </div>
+                <div class="media-window media-cinema">
+                    <video class="media-file"
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                        controls
+                        aria-label="Gameplay preview of The Trial of Size Shifting">
+                        <source src="assets/project-002/intro.mp4" type="video/mp4">
+                    </video>
                 </div>
                 <figcaption>A glimpse into the trial.</figcaption>
             </figure>
@@ -95,9 +104,9 @@
                     <figcaption>Level layout overview</figcaption>
                 </figure>
 
-                <section class="entry entry-dark tilt-soft" data-label="DEVELOPMENT" id="journal">
+                <section class="entry tilt-soft" data-label="DEVELOPMENT" id="journal">
                     <h2>How It Started</h2>
-                    <p>Early sketches helped establish the spatial structure, base ideas of the mechanics and possible collectible placement throughout the cave.</p>
+                    <p>Early sketches helped establish the spatial structure, initial gameplay ideas and possible collectible placement throughout the cave.</p>
                 </section>
 
                 <aside class="artifact artifact-note note-pink tilt-right taped" id="curiosity-note">
@@ -112,9 +121,9 @@
 
             <section class="entry entry-cream span-4 tilt-left taped" data-label="SCOPE & CREDITS" id="scope">
                 <h2>Scope & Credits</h2>
-                <p><strong>My contribution:</strong> cave layout, level progression, puzzle design, lighting, custom blockout props, and the grading concept.</p>
-                <p><strong>Course-provided systems:</strong> player controller, character model, size-shifting mechanic, switches, doors, crates, and collectible coins.</p>
-                <p><strong>Credits:</strong> Instructor credit wording will be updated.</p>
+                <p><strong>My contribution:</strong> sketches, cave layout, level progression, puzzle design, lighting, custom blockout props, and the grading concept.</p>
+                <p><strong>Course-provided systems:</strong> Player controller, character model, size-shifting system and core interactive mechanics provided by the course instructor.</p>
+                <p><strong>Credits:</strong> Course Instructor: Joel Keßler</p>
             </section>
 
             <figure class="artifact artifact-photo span-8 tilt-right taped" id="scope-shot">
@@ -123,15 +132,45 @@
                     <span>INGAME SCREENSHOT</span>
                 </div>
                 <div class="media-window media-wide">
-                    <div class="media-placeholder">
-                        <strong>INGAME SCREENSHOT</strong>
-                        <span>INTRO / OVERVIEW SHOT</span>
-                    </div>
+                    <img class="media-file"
+                        src="assets/project-002/18.png"
+                        alt="Gameplay view of the magical cave">
                 </div>
-                <figcaption>Early look at the cave and its whitebox atmosphere.</figcaption>
+                <figcaption>Welcome to my little Cave! c:</figcaption>
             </figure>
 
+        <div class="room-board room-01 span-12">
 
+            <figure class="artifact artifact-photo tilt-left taped" id="entrance-shot">
+
+                <div class="artifact-topline">
+                    <span>ROOM 01 // VISUAL RECORD</span>
+                    <span>THE BEGINNING</span>
+                </div>
+
+                <div class="media-window media-cinema">
+                    <img class="media-file"
+                        src="assets/project-002/01.png"
+                        alt="Entrance to the magical cave">
+                </div>
+
+                <figcaption>Welcome, little wizard! Hope you brought your curiosity. </figcaption>
+
+            </figure>
+
+            <figure class="artifact artifact-polaroid tilt-right taped" id="entrance-sign">
+
+                <div class="media-window media-square">
+                    <img class="media-file"
+                        src="assets/project-002/02.png"
+                        alt="Introduction sign explaining the trial">
+                </div>
+
+                <figcaption>The Introduction.</figcaption>
+
+            </figure>
+
+        </div>
 
         <div class="room-board room-02 span-12">
 
@@ -142,10 +181,9 @@
                 </div>
 
                 <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>BRIDGE & COIN PLACEMENT</strong>
-                        <span>INGAME SCREENSHOT</span>
-                    </div>
+                    <img class="media-file"
+                        src="assets/project-002/03.png"
+                        alt="Bridge area and collectible placement">
                 </div>
 
                 <figcaption>Where do you wanna go?</figcaption>
@@ -153,9 +191,9 @@
 
             <figure class="artifact artifact-polaroid tilt-left taped" id="bridge-sketch">
                 <div class="media-window media-square">
-                    <a href="assets/project-002/2.1_Torbogen.png" target="_blank" rel="noopener">
+                    <a href="assets/project-002/sketch02.png" target="_blank" rel="noopener">
                         <img class="media-file"
-                            src="assets/project-002/2.1_Torbogen.png"
+                            src="assets/project-002/sketch02.png"
                             alt="Planning sketch of the bridge and collectible placement">
                     </a>
                 </div>
@@ -165,14 +203,14 @@
             <section class="entry tilt-soft" data-label="SPATIAL DESIGN" id="bridge-analysis">
                 <h2>Beyond the Obvious Path</h2>
 
-                <p>The main path offers a clearly visible collectible, while an optional elevated route conceals additional rewards. By deliberately controlling sightlines, the cave's geometry encourages players to explore beyond the immediately visible path.</p>
+                <p>I placed a coin along the main path to draw the player's attention, while keeping other rewards out of sight. The idea was to encourage exploration without making it feel like a requirement.</p>
 
-                <p>After introducing size-shifting in the previous section, this area gives players room to explore at their normal size, while a hidden passage rewards the use of their tiny form.</p>
+                <p>The bridge itself can be explored at normal size, but one of its hidden coins requires the player to shrink down and investigate a small opening. Finding the right balance between hiding something and making it discoverable was particularly interesting to me. A secret still needs to feel worth looking for.</p>
             </section>
 
             <aside class="artifact artifact-note note-pink tilt-right taped" id="bridge-note">
                 <p class="note-label">DESIGN NOTE // 003</p>
-                <p class="note-text">Line of Sight <span class="doodle-underline">DOES</span> matter!!</p>
+                <p class="note-text">Line of Sight <span class="bridge-does">DOES</span> matter!!</p>
                 <img class="note-exclamation exclamation-lila"
                     src="assets/Doodles/lilaausrufezeichen.png" alt="">
 
@@ -192,113 +230,114 @@
                 </div>
 
                 <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>CHAMBER OVERVIEW</strong>
-                        <span>INGAME SCREENSHOT</span>
-                    </div>
+                    <img class="media-file"
+                        src="assets/project-002/04.png"
+                        alt="Overview of the Crate Cave">
                 </div>
 
-                <figcaption>One room, multiple discoveries.</figcaption>
+                <figcaption>Go ahead, get a little distracted</figcaption>
             </figure>
 
             <figure class="artifact artifact-polaroid tilt-right taped" id="crate-sketch">
                 <div class="media-window media-square">
-                    <a href="assets/project-002/3_Kisten.png" target="_blank" rel="noopener">
+                    <a href="assets/project-002/sketch03.png" target="_blank" rel="noopener">
                         <img class="media-file"
-                            src="assets/project-002/3_Kisten.png"
+                            src="assets/project-002/sketch03.png"
                             alt="Planning sketch of the crate chamber">
                     </a>
                 </div>
-                <figcaption>Puzzle planning</figcaption>
+                <figcaption>The art of getting sidetracked <:</figcaption>
             </figure>
 
-            <section class="entry entry-dark tilt-soft" data-label="LAYERED EXPLORATION" id="crate-analysis">
+            <section class="entry tilt-soft" data-label="LAYERED EXPLORATION" id="crate-analysis">
                 <h2>The Crate Cave</h2>
 
-                <p>A centrally placed pressure plate, nearby crates and a direct sightline to the main door communicate the primary objective without explicit instructions.</p>
+                <p>I wanted this room to offer more than just a puzzle to solve.</p>
 
-                <p>Beyond this main puzzle, the room offers several optional discoveries. A second pressure plate opens a hidden door, accessible in giant form, while a side platforming challenge combines normal and tiny traversal.</p>
-
-                <p>Another concealed collectible rewards players who investigate elevated spaces and use their tiny form to explore narrow openings.</p>
+                <p>Changing size plays an important role here, not just in reaching certain areas, but also in discovering them in the first place.</p>
             </section>
 
             <figure class="artifact artifact-photo tilt-right" id="crate-platforming">
                 <div class="artifact-topline">
                     <span>DETAIL RECORD</span>
-                    <span>OPTIONAL ROUTE</span>
+                    <span>VISUAL GUIDANCE</span>
                 </div>
 
                 <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>PLATFORMING ROUTE</strong>
-                        <span>INGAME SCREENSHOT</span>
-                    </div>
+                    <img class="media-file"
+                        src="assets/project-002/06.png"
+                        alt="Illuminated points of interest in the Crate Cave">
                 </div>
 
-                <figcaption>Combining different scales.</figcaption>
+                <figcaption>Illuminated points of interest in the Crate Cave</figcaption>
             </figure>
 
-            <aside class="artifact artifact-note note-pink tilt-left taped" id="crate-note">
-                <p class="note-label">DESIGN NOTE // 004</p>
-                <p class="note-text">Reward the players who actually look around!</p>
-            </aside>
+            <figure class="artifact artifact-polaroid" id="crate-interaction">
+                <div class="media-window">
+                    <img class="media-file"
+                        src="assets/project-002/05.png"
+                        alt="Visual explanation of crate interaction">
+                </div>
+                <figcaption>Now, what could these be for?</figcaption>
+            </figure>
 
+            <section class="entry tilt-soft" data-label="PLAYER GUIDANCE" id="crate-guidance">
+
+                <h2>Guiding with Light</h2>
+
+                <p>I used lighting to highlight several points of interest throughout the room, with the central pressure plate being one of the most prominent.</p>
+
+                <p>Stepping onto the plate opens a door within the player's line of sight. Once they step off, it closes again. The nearby crates provide a solution without the need for further instructions.</p>
+            </section>
+            <figure class="artifact artifact-photo tilt-soft" id="crate-jump">
+                <div class="artifact-topline">
+                    <span>DETAIL RECORD</span>
+                    <span>OPTIONAL PLATFORMING</span>
+                </div>
+
+                <div class="media-window">
+                    <img class="media-file"
+                        src="assets/project-002/07.png"
+                        alt="Side view of the optional platforming route">
+                </div>
+
+                <figcaption>A little safety net.</figcaption>
+            </figure>
+
+            <figure class="artifact artifact-polaroid taped tilt-right" id="crate-jump-detail">
+                <div class="media-window">
+                    <img class="media-file"
+                        src="assets/project-002/08.png"
+                        alt="Perspective from the platforming route">
+                </div>
+
+                <figcaption>A different perspective.</figcaption>
+            </figure>
+
+            <section class="entry tilt-soft" data-label="OPTIONAL EXPLORATION" id="crate-exploration">
+
+                <h2>Room for Curiosity</h2>
+
+                <p>The optional platforming route combines movement at normal and tiny size. A platform underneath catches players who miss a jump, giving them room to experiment without having to start over.</p>
+
+                <p>I also wanted to hide coins in different ways: behind a hidden door, at the end of the platforming route, and even between two cave walls, where players have to shrink down and drop through a small opening.</p>
+
+            </section>
+            <aside class="artifact artifact-note note-pink taped tilt-right" id="crate-curiosity-note">
+                <p class="note-label">DESIGN NOTE // 004</p>
+                <p class="note-text">It's a wizard exam, not a torture chamber. (Idea for Part 2 tho?) </p>
+            </aside>
         </div>
 
 
         <div class="room-board room-04 span-12">
 
-            <figure class="artifact artifact-photo tilt-soft taped" id="switch-shot">
-                <div class="artifact-topline">
-                    <span>ROOM 04 // VISUAL RECORD</span>
-                    <span>VISUAL GUIDANCE</span>
-                </div>
-
-                <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>ROOM OVERVIEW</strong>
-                        <span>THREE SWITCHES / ONE DOOR</span>
-                    </div>
-                </div>
-
-                <figcaption>Three switches, different approaches.</figcaption>
-            </figure>
-
-            <figure class="artifact artifact-polaroid tilt-left taped" id="sightline-01">
-                <div class="media-window media-wide">
-                    <div class="media-placeholder">
-                        <strong>01</strong>
-                        <span>WINDOW</span>
-                    </div>
-                </div>
-                <figcaption>Through the window</figcaption>
-            </figure>
-
-            <figure class="artifact artifact-polaroid tilt-soft taped" id="sightline-02">
-                <div class="media-window media-wide">
-                    <div class="media-placeholder">
-                        <strong>02</strong>
-                        <span>ELEVATOR</span>
-                    </div>
-                </div>
-                <figcaption>Discovering the lift</figcaption>
-            </figure>
-
-            <figure class="artifact artifact-polaroid tilt-right taped" id="sightline-03">
-                <div class="media-window media-wide">
-                    <div class="media-placeholder">
-                        <strong>03</strong>
-                        <span>ELEVATED SWITCH</span>
-                    </div>
-                </div>
-                <figcaption>A new perspective</figcaption>
-            </figure>
-
+        
             <figure class="artifact artifact-polaroid tilt-left taped" id="switch-sketch">
                 <div class="media-window media-square">
-                    <a href="assets/project-002/4.1plan.png" target="_blank" rel="noopener">
+                    <a href="assets/project-002/sketch04.png" target="_blank" rel="noopener">
                         <img class="media-file"
-                            src="assets/project-002/4.1plan.png"
+                            src="assets/project-002/sketch04.png"
                             alt="Planning sketch of switch placement and sightlines">
                     </a>
                 </div>
@@ -306,13 +345,11 @@
             </figure>
 
             <section class="entry tilt-soft" data-label="VISUAL GUIDANCE" id="switch-analysis">
-                <h2>The Three Switches</h2>
+                <h2>Three Levers, One Door</h2>
 
-                <p>Three switches are required to open the Door. Each can only be activated at normal size, but reaching them requires switching between sizes.</p>
+                <p>Each lever is reached using a different size, but all three can only be activated at normal size. I wanted the player to figure out not just where to go, but also how to get there.</p>
 
-                <p>A window provides an early glimpse of one switch. Further exploration reveals the lift, which offers a new sightline towards another switch on an elevated climbing ledge.</p>
-
-                <p> The Order of activation is flexible.</p>
+                <p>I deliberately placed the levers and the elevator within specific sightlines. The first lever is visible through a window, with the elevator right next to it. Once the player reaches the second lever, they can already see the third across the room.</p>
 
             
             </section>
@@ -321,6 +358,39 @@
                 <p class="note-label">DESIGN NOTE // 005</p>
                 <p class="note-text">No arrows or hints needed (hopefully).</p>
             </aside>
+
+             <figure class="artifact artifact-photo tilt-soft taped" id="switch-shot">
+                <div class="artifact-topline">
+                    <span>ROOM 04 // VISUAL RECORD</span>
+                    <span>VISUAL GUIDANCE</span>
+                </div>
+
+                <div class="media-window media-cinema">
+                    <img class="media-file"
+                        src="assets/project-002/09.png"
+                        alt="Entrance to the three-lever puzzle chamber">
+                </div>
+
+                <figcaption>See a lever, pull a lever, repeat</figcaption>
+            </figure>
+
+            <figure class="artifact artifact-polaroid tilt-left taped" id="sightline-01">
+                <div class="media-window media-wide">
+                    <img class="media-file"
+                        src="assets/project-002/10.png"
+                        alt="The first lever visible through a window, with the elevator nearby">
+                </div>
+                <figcaption>Peek-a-boo!</figcaption>
+            </figure>
+
+            <figure class="artifact artifact-polaroid tilt-soft taped" id="sightline-02">
+                <div class="media-window media-wide">
+                    <img class="media-file"
+                        src="assets/project-002/11.png"
+                        alt="Direct line of sight between the second and third lever">
+                </div>
+                <figcaption>I see you, too!</figcaption>
+            </figure>
 
         </div>
 
@@ -334,74 +404,98 @@
                 </div>
 
                 <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>PERSPECTIVE 01</strong>
-                        <span>NORMAL SIZE</span>
-                    </div>
+                    <img class="media-file"
+                        src="assets/project-002/12.png"
+                        alt="Introduction to the perspective-based puzzle">
                 </div>
 
-                <figcaption>One part of the information.</figcaption>
+                <figcaption>Think bigger. Or smaller. Preferably both?</figcaption>
             </figure>
 
             <figure class="artifact artifact-photo tilt-right taped" id="perspective-giant">
                 <div class="artifact-topline">
-                    <span>PERSPECTIVE 02</span>
-                    <span>GIANT SIZE</span>
+                    <span>DETAIL RECORD</span>
+                    <span>STAGE 02</span>
                 </div>
 
-                <div class="media-window media-cinema">
-                    <div class="media-placeholder">
-                        <strong>PERSPECTIVE 02</strong>
-                        <span>GIANT SIZE</span>
-                    </div>
+                <div class="media-window">
+                    <img class="media-file"
+                        src="assets/project-002/14.png"
+                        alt="Second stage of the perspective puzzle">
                 </div>
 
-                <figcaption>The missing piece.</figcaption>
+                <figcaption>Stage 2</figcaption>
             </figure>
 
             <figure class="artifact artifact-polaroid tilt-left taped" id="perspective-sketch">
                 <div class="media-window media-square">
-                    <a href="assets/project-002/05_sketch.png" target="_blank" rel="noopener">
+                    <a href="assets/project-002/sketch05.png" target="_blank" rel="noopener">
                         <img class="media-file"
-                            src="assets/project-002/05_sketch.png"
+                            src="assets/project-002/sketch05.png"
                             alt="Planning sketch of the perspective puzzle">
                     </a>
                 </div>
-                <figcaption>Planning around perspective</figcaption>
+                <figcaption>Same room, different information</figcaption>
             </figure>
 
-            <section class="entry entry-dark tilt-soft" data-label="SPATIAL PERCEPTION" id="perspective-analysis">
+            <section class="entry tilt-soft" data-label="SPATIAL PERCEPTION" id="perspective-analysis">
                 <h2>A Matter of Perspective</h2>
 
-                <p>This room is built around incomplete information. Normal and giant size each reveal different parts of a visual puzzle.</p>
+                <p>This room is built around incomplete information. Being normal-sized or giant reveals different parts of a visual puzzle.</p>
 
                 <p>By combining both perspectives, players can identify the correct symbol combination and choose the corresponding tunnel in tiny form.</p>
 
                 <p>Instead of using size purely for movement, this room uses scale as a way of gathering information and reading the environment.</p>
             </section>
 
-            <figure class="drawing-pair" id="perspective-drawings">
+            <div id="perspective-drawings">
 
-                <div class="artifact artifact-polaroid tilt-left taped drawing-first">
-                    <div class="media-window media-cinema">
+                <figure class="artifact artifact-polaroid tilt-soft taped">
+                    <div class="media-window">
                         <img class="media-file"
-                            src="assets/project-002/drawing2.png"
-                            alt="Hand-drawn signage inside the cave">
+                            src="assets/project-002/13.png"
+                            alt="Correct Way and Wrong Way signs">
                     </div>
+
+                    <figcaption>Pretty straightforward tbf</figcaption>
+                </figure>
+
+                <div class="secret-card">
+
+                    <div class="secret-reveal" id="wrong-way-secret">
+                        <div class="secret-content">
+                            <p class="note-label">DESIGN NOTE // 006</p>
+                            <p class="note-text">For anyone who takes the wrong way anyway, there's a little “Told you so” waiting on their way back.</p>
+                        </div>
+                    </div>
+
+                    <button class="secret-tab"
+                            type="button"
+                            aria-expanded="false"
+                            aria-controls="wrong-way-secret"
+                            onclick="this.setAttribute('aria-expanded', this.parentElement.classList.toggle('is-open'))">
+                        Psst...
+                        <span class="secret-arrow" aria-hidden="true">↓</span>
+                    </button>
+
                 </div>
 
-                <div class="artifact artifact-polaroid tilt-right taped drawing-second">
-                    <div class="media-window media-cinema">
-                        <img class="media-file"
-                            src="assets/project-002/drawing1.png"
-                            alt="Hand-drawn visual clues">
-                    </div>
+            </div>
+            <figure class="artifact artifact-photo tilt-soft taped" id="perspective-final">
+
+                <div class="artifact-topline">
+                    <span>ROOM 05 // VISUAL RECORD</span>
+                    <span>FINAL DISCOVERY</span>
                 </div>
 
-               <figcaption class="artifact artifact-note note-pink tilt-left taped">
-                    <p class="note-label">DESIGN NOTE // 006</p>
-                    <p class="note-text">Drawing (/Writing) these was fun. Too bad they had to stay that simple :(</p>
-                </figcaption>
+                <div class="media-window">
+                    <img class="media-file"
+                        src="assets/project-002/15.png"
+                        alt="Final cavern of the perspective room">
+                </div>
+
+                <figcaption>I really like this part of the Cave <: </figcaption>
+
             </figure>
 
         </div>
@@ -409,24 +503,37 @@
         
 <div class="room-board trial-ending span-12">
 
-    <figure class="artifact artifact-photo tilt-left taped" id="ending-shot">
+    <figure class="artifact artifact-photo tilt-soft taped" id="ending-shot">
         <div class="artifact-topline">
             <span>FINAL RECORD</span>
-            <span>TRIAL COMPLETE</span>
+            <span>THE LAST CHAMBER</span>
         </div>
 
-        <div class="media-window media-cinema">
-            <div class="media-placeholder">
-                <strong>TRIAL COMPLETE</strong>
-                <span>FINAL GRADE SCREEN</span>
-            </div>
+        <div class="media-window">
+            <img class="media-file"
+                 src="assets/project-002/16.png"
+                 alt="Overview of the final chamber">
         </div>
 
-        <figcaption>The end of the trial.</figcaption>
+        <figcaption>Almost there, little wizard.</figcaption>
     </figure>
+
+    <section class="entry tilt-soft" data-label="REWARD DESIGN" id="grade-analysis">
+        <h2>The Final Grade</h2>
+
+        <p>At the beginning of the trial, players are introduced to the grading system. The more coins they discover, the better their final grade.</p>
+
+        <p>Collectibles are not required to complete the level. Instead, the grading system gives exploration a purpose without making it mandatory.</p>
+
+        <p class="implementation-note">The grading system was designed by me and implemented through a small AI-assisted C# script.</p>
+    </section>
 
     <section class="entry entry-cream tilt-right taped" data-label="GRADING SYSTEM" id="grade-chart">
         <h2>Trial Results</h2>
+
+        <img class="grade-stars"
+            src="assets/Doodles/sternedreilila.png"
+            alt=""> 
 
         <ul class="detail-list">
             <li><span>GRADE A</span><span>18–20 Coins</span></li>
@@ -435,39 +542,262 @@
             <li><span>GRADE D</span><span>5–9 Coins</span></li>
             <li><span>GRADE E</span><span>0–4 Coins</span></li>
         </ul>
-    </section>
-
-    <figure class="artifact artifact-polaroid tilt-left taped" id="intro-sign">
-        <div class="media-window media-square">
-            <div class="media-placeholder">
-                <strong>INTRODUCTION</strong>
-                <span>INGAME SIGNAGE</span>
-            </div>
+        <div class="tiny-certificate">
+            <p class="certificate-label">CERTIFICATION</p>
+            <p class="certificate-text">
+                Officially qualified to be tiny.
+            </p>
         </div>
 
-        <figcaption>Setting expectations from the start.</figcaption>
+        <img class="grade-stars-gold"
+            src="assets/Doodles/sternedreigold.png"
+            alt="">
+
+    </section>
+
+    <figure class="artifact artifact-polaroid tilt-left taped" id="ending-reveal">
+        <div class="media-window">
+            <img class="media-file"
+                 src="assets/project-002/17.png"
+                 alt="Finish area with a collage of cats">
+        </div>
+
+        <figcaption> A little hint of what’s waiting at the end.</figcaption>
     </figure>
 
-    <section class="entry entry-dark tilt-soft" data-label="REWARD DESIGN" id="grade-analysis">
-        <h2>The Final Grade</h2>
+    <aside class="artifact artifact-note note-pink tilt-left taped" id="cat-note">
+        <p class="note-label">PERSONAL NOTE // 007</p>
+        <p class="note-text">Yes, those are my pets! :3</p>
 
-        <p>At the beginning of the trial, players are introduced to the grading system. The more coins they discover, the better their final grade.</p>
+        <img class="pet-cat-face"
+            src="assets/Doodles/cat.png"
+            alt="">
 
-        <p>Collectibles are not required to complete the level. Instead, the grading system is designed to give exploration a purpose without making it mandatory.</p>
+        <img class="pet-heart-pink"
+            src="assets/Doodles/herzpink.png"
+            alt="">
 
-        <p class="implementation-note">The grading system was designed by me and implemented through a small AI-assisted C# script.</p>
-    </section>
-
-    <aside class="artifact artifact-note note-pink tilt-right taped" id="grade-note">
-        <p class="note-label">DESIGN NOTE // 007</p>
-        <p class="note-text">Finished the trial... but did you find everything?</p>
+        <img class="pet-heart-lila"
+            src="assets/Doodles/herzlila.png"
+            alt="">
     </aside>
 
+    <figure class="artifact artifact-photo tilt-right taped" id="ending-gif">
+        <div class="artifact-topline">
+            <span>GAMEPLAY RECORD</span>
+            <span>FINAL RESULT</span>
         </div>
 
-        <section class="entry entry-dark span-12 tilt-soft" data-label="REFLECTION" id="learned">
-            <h2>Looking Back</h2>
-            <p>[Reflection to be added after completion and playtesting.]</p>
+        <div class="media-window">
+            <video class="media-file"
+                autoplay
+                loop
+                muted
+                playsinline
+                aria-label="Demonstration of the final grading system">
+                <source src="assets/project-002/Finish_gifx.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <figcaption> Straight A's in cave crawling</figcaption>
+    </figure>
+
+    <aside class="artifact artifact-note note-pink tilt-right taped" id="language-note">
+        <p class="note-label">SIDE NOTE // 008</p>
+        <p class="note-text">All this effort for academic validation...</p>
+    </aside>
+
+</div>
+
+        <section class="reflection-board span-12" id="learned">
+
+
+            <div class="reflection-grid">
+
+                <article class="entry tilt-left" data-label="REFLECTION" id="reflection-guidance">
+
+                    <h2>Guiding Without Forcing</h2>
+
+                    <p>My biggest learning experience was understanding the relationship between spatial composition, player guidance and player experience. Playtesting helped me explore how differently players respond to physical boundaries and subtle environmental cues. I particularly enjoyed using lighting, roots and rock formations to guide attention without explicitly telling players where to go.</p>
+
+                </article>
+
+                <article class="entry tilt-right" data-label="REFLECTION" id="reflection-environment">
+
+                    <h2>Designing Imperfection</h2>
+
+                    <p>Creating a natural-looking cave was surprisingly challenging. I repeatedly caught myself arranging lights, rocks and walls too symmetrically. Learning to embrace irregularity helped me create a more convincing environment that serves both atmosphere and gameplay.</p>
+
+                </article>
+
+                <article class="entry tilt-soft" data-label="REFLECTION" id="reflection-scope">
+
+                    <h2>Knowing Where to Stop</h2>
+
+                    <p>Not every player will be motivated by optional collectibles alone. While additional challenges could address this, I deliberately kept the scope manageable. Rather than introducing underdeveloped mechanics, I chose to focus on refining the existing rooms and challenges.</p>
+
+                </article>
+
+                <article class="entry tilt-right" data-label="REFLECTION" id="reflection-growth">
+
+                    <h2>Finding My Direction</h2>
+                        <img class="reflection-stars-lila"
+                            src="assets/Doodles/sternedreilila.png"
+                            alt="">
+
+                        <img class="reflection-stars-gold"
+                            src="assets/Doodles/sternedreigold.png"
+                            alt="">
+                    <p>This project gave me the opportunity to develop my understanding of Unity while exploring my own ideas through sketching, experimentation and implementation. Seeing my initial sketches gradually become a playable environment reinforced my interest in level design and motivated me to continue exploring this field.</p>
+
+                </article>
+
+                <aside class="artifact artifact-note note-pink tilt-left taped" id="reflection-note">
+
+                    <p class="note-label">PERSONAL NOTE</p>
+
+                    <p class="note-text">Turns out, I really enjoy building worlds :D</p>
+
+                    <img class="reflection-heart-pink"
+                        src="assets/Doodles/herzpink.png"
+                        alt="">
+
+                    <img class="reflection-heart-lila"
+                        src="assets/Doodles/herzlila.png"
+                        alt="">
+
+                </aside>
+
+            </div>
+
+        </section>
+
+        <section class="entry span-12 tilt-soft" data-label="FUTURE ITERATIONS" id="future-iterations">
+
+            <h2>Beyond the Trial</h2>
+
+            <img class="future-stars-pink"
+                src="assets/Doodles/sternedreipink.png"
+                alt="">
+
+            <img class="future-stars-lila"
+                src="assets/Doodles/sternedreilila.png"
+                alt="">
+
+            <p>There are several ideas I would love to explore if I were to develop this project further.</p>
+
+            <ul>
+                <li><strong>Time-based Challenges:</strong> A countdown that can result in failure, or a time-based grading system where completion time influences the player's final grade.</li>
+
+                <li><strong>Enemy Encounters:</strong> Enemies that actively pursue the player, potentially restricted to specific areas or reacting differently depending on the player's current size.</li>
+
+                <li><strong>Personal Records & Achievements:</strong> Tracking and displaying best completion times, alongside achievements that encourage replayability and experimentation.</li>
+
+                <li><strong>Beyond Size Shifting:</strong> My biggest idea would be to expand the project into a series of magical trials, each introducing new spells, environments and challenges. Abilities such as levitation or teleportation could open up entirely new possibilities for puzzle and level design.</li>
+            </ul>
+            <p class="future-scribble">
+                A wizard's education is never truly finished...
+            </p>
+        </section>
+
+        <section class="coin-journal span-12" id="coin-journal">
+
+            <div class="coin-book" id="coin-book">
+
+                <div class="coin-cover" id="coin-cover">
+
+                    <div class="coin-cover-rings" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <img class="coin-cover-stars-gold"
+                        src="assets/Doodles/sternedreigold.png"
+                        alt="">
+
+                    <img class="coin-cover-stars-lila"
+                        src="assets/Doodles/sternedreilila.png"
+                        alt="">
+
+                    <p class="coin-cover-label">COLLECTOR'S JOURNAL</p>
+
+                    <h2>The Coin Chronicles</h2>
+
+                    <p class="coin-cover-subtitle">20 little secrets...</p>
+
+                    <p class="coin-cover-warning">Spoilers! </p>
+
+                    <button type="button" id="coin-open">
+                        Open 
+                    </button>
+
+                </div>
+
+                <div class="coin-cover coin-back-cover" id="coin-back-cover" hidden>
+
+                    <div class="coin-cover-rings" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <img class="back-stars-top"
+                        src="assets/Doodles/sternedreigold.png" alt="">
+
+                    <img class="back-stars-bottom"
+                        src="assets/Doodles/sternedreigold.png" alt="">
+
+                    <img class="back-heart"
+                        src="assets/Doodles/herzpink.png" alt="">
+
+                    <p class="coin-back-message">That's all the coins!</p>
+
+                    <button type="button" id="coin-close">
+                        Close Journal
+                    </button>
+
+                    <button type="button" id="coin-back-previous">
+                        ← Previous
+                    </button>
+
+                </div>
+
+                <div class="coin-spread" id="coin-spread" hidden>
+
+                    <div class="coin-page" id="coin-page-left"></div>
+
+                    <div class="coin-rings" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="coin-page" id="coin-page-right"></div>
+
+                </div>
+
+            </div>
+
+            <div class="coin-navigation" id="coin-navigation" hidden>
+
+                <button type="button" id="coin-prev">← Previous</button>
+
+                <span id="coin-page-counter"></span>
+
+                <button type="button" id="coin-next">Next →</button>
+
+            </div>
+
         </section>
 
         <figure class="artifact artifact-photo span-12 taped" id="walkthrough">
@@ -476,11 +806,16 @@
                 <span>SPAWN TO FINISH</span>
             </div>
 
-            <div class="media-window media-wide">
-                <div class="media-placeholder">
-                    <strong>FULL LEVEL WALKTHROUGH</strong>
-                    <span>GAMEPLAY VIDEO</span>
-                </div>
+            <div class="media-window media-cinema">
+                <iframe
+                    class="media-file"
+                    src="https://www.youtube-nocookie.com/embed/RRps191Y8VQ"
+                    title="The Trial of Size Shifting — Full Walkthrough"
+                    loading="lazy"
+                    style="border: 0;"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
             </div>
 
             <figcaption>The complete trial.</figcaption>
@@ -494,5 +829,549 @@
         </nav>
         <p class="case-endnote">LIL DOE // END OF CASE FILE 002</p>
     </main>
+    <script>
+        const coinPages = [
+            {   
+                title: "Coin 01",
+                image: "Coin_01.png",
+                note: "",
+                stickers: [
+                    {
+                        image: "sternedreigold.png",
+                        style: "width: 65px; top: 10px; right: 25px; transform: rotate(15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 02 & 04",
+                image: "Coin_02_04.png",
+                note: "Both coins are visible from this spot!",
+                stickers: [
+                    {
+                        image: "sterneinzelnlila.png",
+                        style: "width: 35px; bottom: 35px; right: 20px; transform: rotate(-15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coin 03",
+                image: "Coin_03.png",
+                note: "Something's hiding back there.",
+                notePosition: "top",
+                noteStyle: "transform: rotate(-5deg); text-align: left; margin: 0 10px 25px;",
+                stickers: [
+                    {
+                        image: "lilaausrufezeichen.png",
+                        style: "width: 45px; bottom: 20px; left: 15px; transform: rotate(-15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 05 & 06",
+                image: "Coin_05_06.png",
+                note: "You see 05 now. 06 is already part of the scene - you just don't know it yet.",
+                stickers: [
+                    {
+                        image: "sternedreigold.png",
+                        style: "width: 55px; top: 10px; right: 20px; transform: rotate(-10deg);"
+                    },
+                    {
+                        image: "sterneinzelnpink.png",
+                        style: "width: 30px; bottom: 25px; left: 15px; transform: rotate(20deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 07 & 08",
+                image: "Coin_07_08.png",
+                note: "Both coins mark the main path. But maybe there's more to discover off the beaten track...",
+                stickers: [
+                    {
+                        image: "pinkausrufezeichen.png",
+                        style: "width: 40px; top: 10px; right: 25px; transform: rotate(12deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coin 09",
+                image: "Coin_09.png",
+                note: "Like this one, maybe? c: ",
+                notePosition: "top",
+                noteStyle: "transform: rotate(4deg); text-align: right; margin: 0 15px 25px;",
+                stickers: [
+                    {
+                        image: "sternedreilila.png",
+                        style: "width: 65px; bottom: 15px; left: 30px; transform: rotate(-15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 10 & 08",
+                image: "Coin_10_08.png",
+                note: "Sometimes all it takes is a different perspective to spot both the main path and a hidden reward.",
+                noteStyle: "transform: rotate(-3deg); text-align: left;",
+                stickers: [
+                    {
+                        image: "sterneinzelnpink.png",
+                        style: "width: 40px; top: 15px; right: 30px; transform: rotate(20deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coin 11",
+                image: "Coin_11.png",
+                note: "Maybe there's something behind there, too?",
+                notePosition: "top",
+                noteStyle: "transform: rotate(3deg); margin: 0 10px 25px;",
+                stickers: [
+                    {
+                        image: "lilaausrufezeichen.png",
+                        style: "width: 45px; bottom: 35px; right: 25px; transform: rotate(15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coin 12",
+                image: "Coin_12.png",
+                note: "",
+                stickers: [
+                    {
+                        image: "sternedreipink.png",
+                        style: "width: 65px; bottom: 20px; right: 25px; transform: rotate(-15deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 13 & 14",
+                image: "Coin_13_14.png",
+                note: "Follow the coin, find the lever.",
+                noteStyle: "transform: rotate(4deg); text-align: right;",
+                stickers: [
+                    {
+                        image: "sternedreigold.png",
+                        style: "width: 55px; top: 10px; right: 25px; transform: rotate(10deg);"
+                    }
+                ]
+            },
+           {
+                title: "Coin 15",
+                image: "Coin_15.png",
+                note: "",
+                stickers: [
+                    {
+                        image: "sternedreigold.png",
+                        style: "width: 70px; top: 8px; right: 25px; transform: rotate(15deg);"
+                    },
+                    {
+                        image: "sternedreilila.png",
+                        style: "width: 90px; bottom: 30px; left: 35px; transform: rotate(-20deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 16 & 17",
+                image: "Coin_16_17.png",
+                note: "One of these tunnels leads to yet another coin...",
+                noteStyle: "transform: rotate(-3deg); text-align: left;"
+            },
+            {
+                title: "Coin 18",
+                image: "Coin_18.png",
+                note: "Still my favorite part of the cave.",
+                noteStyle: "transform: rotate(-2deg); text-align: left;",
+                stickers: [
+                    {
+                        image: "herzpink.png",
+                        style: "width: 34px; top: 12px; right: 28px; transform: rotate(12deg);"
+                    },
+                    {
+                        image: "herzlila.png",
+                        style: "width: 24px; top: 38px; right: 12px; transform: rotate(-10deg);"
+                    }
+                ]
+            },
+            {
+                title: "Coins 19 & 20",
+                image: "Coin_19_20.png",
+                note: "Almost there <:",
+                noteStyle: "transform: rotate(3deg); text-align: right;"
+            },
+        ];
+
+        let currentPage = 0;
+
+        const coinCover = document.getElementById("coin-cover");
+        const coinBackCover = document.getElementById("coin-back-cover");
+        const coinSpread = document.getElementById("coin-spread");
+        const coinNavigation = document.getElementById("coin-navigation");
+        const coinLeft = document.getElementById("coin-page-left");
+        const coinRight = document.getElementById("coin-page-right");
+        const coinPrev = document.getElementById("coin-prev");
+        const coinNext = document.getElementById("coin-next");
+        const coinCounter = document.getElementById("coin-page-counter");
+
+        function createCoinPage(index) {
+            const page = coinPages[index];
+
+            if (!page) return "";
+
+            const noteHTML = page.note ? `
+                <div class="coin-page-note" style="${page.noteStyle || ""}">
+                    ${page.note}
+                </div>
+            ` : "";
+
+            return `
+                <p class="coin-page-label">${page.title}</p>
+
+                ${page.notePosition === "top" ? noteHTML : ""}
+
+                <figure class="coin-photo">
+                    <a href="assets/Coins/${page.image}" target="_blank" rel="noopener">
+                        <img src="assets/Coins/${page.image}"
+                            alt="${page.title}"
+                            loading="lazy">
+                    </a>
+                </figure>
+
+                ${page.notePosition !== "top" ? noteHTML : ""}
+
+                ${(page.stickers || []).map(sticker => `
+                    <img class="coin-sticker"
+                        src="assets/Doodles/${sticker.image}"
+                        style="${sticker.style}"
+                        alt="">
+                `).join("")}
+
+                <span class="coin-page-number">
+                    ${String(index + 1).padStart(2, "0")}
+                </span>
+            `;
+        }
+
+        function renderCoinBook() {
+            coinLeft.innerHTML = createCoinPage(currentPage);
+            coinRight.innerHTML = createCoinPage(currentPage + 1);
+
+            coinCounter.textContent =
+                `${currentPage + 1}–${currentPage + 2} / ${coinPages.length}`;
+
+            coinPrev.textContent =
+                currentPage === 0 ? "← Close Journal" : "← Previous";
+
+            coinNext.disabled = false;
+
+            coinNext.textContent =
+                currentPage + 2 >= coinPages.length
+                    ? "Finish Journal →"
+                    : "Next →";
+        }
+
+        document.getElementById("coin-open").addEventListener("click", async () => {
+            if (isTurning) return;
+
+            isTurning = true;
+            currentPage = 0;
+
+            const reduceMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+           if (!reduceMotion) {
+                const opening = coinCover.animate(
+                    [
+                        { transform: "rotate(-2deg) rotateY(0deg)" },
+                        { transform: "rotate(-2deg) rotateY(-90deg)" }
+                    ],
+                    {
+                        duration: 450,
+                        easing: "ease-in",
+                        fill: "forwards"
+                    }
+                );
+ 
+                await opening.finished;
+                coinCover.hidden = true;
+                opening.cancel();
+            } else {
+                coinCover.hidden = true;
+            }
+
+            coinSpread.hidden = false;
+            coinNavigation.hidden = false;
+            renderCoinBook();
+
+            if (!reduceMotion) {
+                await coinLeft.animate(
+                    [
+                        { transform: "rotateY(90deg)" },
+                        { transform: "rotateY(0deg)" }
+                    ],
+                    {
+                        duration: 450,
+                        easing: "ease-out"
+                    }
+                ).finished;
+            }
+
+            isTurning = false;
+        });
+
+        let isTurning = false;
+
+        async function turnCoinPage(direction) {
+            if (isTurning) return;
+
+            isTurning = true;
+
+            const turningPage = direction === 1 ? coinRight : coinLeft;
+            const reduceMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+            if (!reduceMotion) {
+                const animation = turningPage.animate(
+                    [
+                        { transform: "rotateY(0deg)", opacity: 1 },
+                        {
+                            transform: direction === 1
+                                ? "rotateY(-90deg)"
+                                : "rotateY(90deg)",
+                            opacity: 0.3
+                        }
+                    ],
+                    {
+                        duration: 300,
+                        easing: "ease-in",
+                        fill: "forwards"
+                    }
+                );
+
+                await animation.finished;
+                animation.cancel();
+            }
+
+            currentPage += direction * 2;
+            renderCoinBook();
+
+            if (!reduceMotion) {
+                const arrivingPage = direction === 1 ? coinLeft : coinRight;
+
+                await arrivingPage.animate(
+                    [
+                        {
+                            transform: direction === 1
+                                ? "rotateY(90deg)"
+                                : "rotateY(-90deg)",
+                            opacity: 0.3
+                        },
+                        { transform: "rotateY(0deg)", opacity: 1 }
+                    ],
+                    {
+                        duration: 300,
+                        easing: "ease-out"
+                    }
+                ).finished;
+            }
+
+            isTurning = false;
+        }
+
+        coinPrev.addEventListener("click", async () => {
+            if (isTurning) return;
+
+            if (currentPage === 0) {
+                isTurning = true;
+
+                const reduceMotion = window.matchMedia(
+                    "(prefers-reduced-motion: reduce)"
+                ).matches;
+
+                if (!reduceMotion) {
+                    const closing = coinLeft.animate(
+                        [
+                            { transform: "rotateY(0deg)" },
+                            { transform: "rotateY(90deg)" }
+                        ],
+                        {
+                            duration: 450,
+                            easing: "ease-in",
+                            fill: "forwards"
+                        }
+                    );
+
+                    await closing.finished;
+                    coinSpread.hidden = true;
+                    closing.cancel();
+                }
+
+                coinSpread.hidden = true;
+                coinNavigation.hidden = true;
+                coinCover.hidden = false;
+
+                if (!reduceMotion) {
+                    await coinCover.animate(
+                        [
+                            { transform: "rotate(-2deg) rotateY(-90deg)" },
+                            { transform: "rotate(-2deg) rotateY(0deg)" }
+                        ],
+                        {
+                            duration: 450,
+                            easing: "ease-out"
+                        }
+                    ).finished;
+                }
+
+                isTurning = false;
+            } else {
+                turnCoinPage(-1);
+            }
+        });
+
+        coinNext.addEventListener("click", async () => {
+            if (isTurning) return;
+
+            if (currentPage + 2 < coinPages.length) {
+                turnCoinPage(1);
+            } else {
+                isTurning = true;
+
+                const reduceMotion = window.matchMedia(
+                    "(prefers-reduced-motion: reduce)"
+                ).matches;
+
+                if (!reduceMotion) {
+                    const closing = coinRight.animate(
+                        [
+                            { transform: "rotateY(0deg)" },
+                            { transform: "rotateY(-90deg)" }
+                        ],
+                        {
+                            duration: 450,
+                            easing: "ease-in",
+                            fill: "forwards"
+                        }
+                    );
+
+                    await closing.finished;
+
+                    coinSpread.hidden = true;
+                    closing.cancel();
+                }
+
+                coinSpread.hidden = true;
+                coinNavigation.hidden = true;
+                coinBackCover.hidden = false;
+
+                if (!reduceMotion) {
+                    await coinBackCover.animate(
+                        [
+                            { transform: "rotate(2deg) rotateY(90deg)" },
+                            { transform: "rotate(2deg) rotateY(0deg)" }
+                        ],
+                        {
+                            duration: 450,
+                            easing: "ease-out"
+                        }
+                    ).finished;
+                }
+
+                isTurning = false;
+            }
+        });
+
+        document.getElementById("coin-close").addEventListener("click", async () => {
+    if (isTurning) return;
+    isTurning = true;
+
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reduceMotion) {
+        const flipping = coinBackCover.animate(
+            [
+                { transformOrigin: "center", transform: "rotate(2deg) rotateY(0deg)" },
+                { transformOrigin: "center", transform: "rotate(2deg) rotateY(90deg)" }
+            ],
+            {
+                duration: 350,
+                easing: "ease-in",
+                fill: "forwards"
+            }
+        );
+
+        await flipping.finished;
+                coinBackCover.hidden = true;
+                flipping.cancel();
+            }
+
+            coinBackCover.hidden = true;
+            coinCover.hidden = false;
+            currentPage = 0;
+
+            if (!reduceMotion) {
+                await coinCover.animate(
+                    [
+                        { transformOrigin: "center", transform: "rotate(-2deg) rotateY(-90deg)" },
+                        { transformOrigin: "center", transform: "rotate(-2deg) rotateY(0deg)" }
+                    ],
+                    {
+                        duration: 350,
+                        easing: "ease-out"
+                    }
+                ).finished;
+            }
+
+            isTurning = false;
+        });
+
+        document.getElementById("coin-back-previous").addEventListener("click", async () => {
+    if (isTurning) return;
+    isTurning = true;
+
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reduceMotion) {
+        const opening = coinBackCover.animate(
+            [
+                { transform: "rotate(2deg) rotateY(0deg)" },
+                { transform: "rotate(2deg) rotateY(90deg)" }
+            ],
+            {
+                duration: 450,
+                easing: "ease-in",
+                fill: "forwards"
+            }
+        );
+
+        await opening.finished;
+        coinBackCover.hidden = true;
+        opening.cancel();
+    }
+
+    coinBackCover.hidden = true;
+    coinSpread.hidden = false;
+    coinNavigation.hidden = false;
+    renderCoinBook();
+
+        if (!reduceMotion) {
+            await coinRight.animate(
+                [
+                    { transform: "rotateY(-90deg)" },
+                    { transform: "rotateY(0deg)" }
+                ],
+                {
+                    duration: 450,
+                    easing: "ease-out"
+                }
+            ).finished;
+        }
+
+        isTurning = false;
+    });
+    </script>
 </body>
 </html>

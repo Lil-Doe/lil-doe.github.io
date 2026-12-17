@@ -2,12 +2,14 @@
 
 <html lang="en">
 
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Lil Doe - Portfolio</title>
     <link rel="stylesheet" href="style.css"> 
+    <link rel="icon" type="image/png" href="assets/Doodles/cat.png">
 </head>
 
 <body>
@@ -66,7 +68,7 @@
                         </p>
 
                         <p class="cover-handnote">
-                            ↳ no idea what i'm doing (yet)
+                             ↳ no idea what I'm doing (yet)
                         </p>
 
                         <div class="cover-footer">
@@ -98,11 +100,17 @@
 
                     <div class="experiment-topline">
                         <p class="experiment-number">EXPERIMENT 002</p>
-                        <span class="status status-active">IN PROGRESS</span>
+                        <span class="status status-stable status-with-scribble">
+                            COMPLETED
+                            <span class="status-scribble">somewhat</span>
+                        </span>
                     </div>
 
                     <div class="experiment-image">
-                        NO VISUAL ON FILE
+                        <img
+                            src="assets/project-002/18.png"
+                            alt="Gameplay screenshot of The Trial of Size Shifting"
+                        >
                     </div>
 
                     <h3>The Trial of Size Shifting</h3>
@@ -116,7 +124,7 @@
                     <div class="experiment-details">
                         <span>TYPE // 3D LEVEL DESIGN</span>
                         <span>ENGINE // UNITY 6</span>
-                        <span>SCOPE // WHITEBOX</span>
+                        <p>SCOPE // WHITEBOX <span class="scope-scribble">not exactly plain or white anymore. oops</span></p>
                     </div>
 
                 </a>
@@ -136,7 +144,7 @@
                         >
                     </div>
                     
-                    <h3>The Settings ARE The Game</h3>
+                    <h3>The Settings ARE the Game</h3>
 
                     <p class="experiment-summary">
                         What if the settings were part of the puzzle? 
@@ -190,6 +198,47 @@
 
         </section>
 
+        <section class="ai-note" id="ai-transparency">
+
+            <p class="ai-note-label">IMPORTANT</p>
+
+            <h2>
+                <span class="ai-note-title">A Little Note on AI</span>
+            </h2>
+
+            <img class="ai-exclamation-pink"
+                src="assets/Doodles/pinkausrufezeichen.png" alt="">
+
+            <img class="ai-exclamation-lila"
+                src="assets/Doodles/lilaausrufezeichen.png" alt="">
+
+            <p>
+                I'm a Game Design student, not a web developer or an
+                experienced programmer. So yes, AI helped me build this
+                website, figure out code, solve technical problems and
+                make sense of things I hadn't learned yet.
+            </p>
+
+            <p>
+                The ideas, design decisions and creative direction behind
+                my projects are my own. AI helps me bridge the gap between
+                what I imagine and what I currently know how to build.
+            </p>
+
+            <p class="ai-note-scribble">
+                Still figuring things out, one experiment at a time.
+                <img class="ai-happy"
+                    src="assets/Doodles/happypink.png" alt="">
+            </p>
+
+            <img class="ai-stars"
+                src="assets/Doodles/sternedreigold.png" alt="">
+
+            <img class="ai-heart"
+                src="assets/Doodles/herzpink.png" alt="">
+
+        </section>
+
         <div class="archive-bottom"> 
 
             <section class="about" id="about">
@@ -218,17 +267,73 @@
 
                     <h2>About Me</h2>
 
-                    <p>
-                        I'm Lilly, a Game Design student drawn to strange worlds,
-                        memorable characters and interactive storytelling.
-                    </p>
+                        <p>
+                            Helluu! I'm Lilly, a Game Design student who can get
+                            a little too carried away decorating a room or figuring
+                            out where a light looks best.
+                        </p>
 
-                    <p>
-                        I'm learning by making small things, testing ideas,
-                        making mistakes and seeing where they lead.
-                    </p>
+                        <p>
+                            I love games that give me the freedom to explore every
+                            little corner, make things my own and simply spend time
+                            in a world because I enjoy being there. That's also the
+                            kind of experience I'd love to create someday.
+                        </p>
+
+                        <p>
+                            I'm curious, experimental and probably a little too
+                            particular about small details. I tend to lose myself
+                            in the things I create, but that's also my favorite
+                            part of the process.
+                        </p>
+
+                        
 
                 </div>
+
+                <div class="personal-note-stack">
+
+        <aside class="personal-note">
+
+                <p class="personal-note-label">
+                    UNNECESSARY BUT IMPORTANT INFORMATION
+                </p>
+
+                <h3>A few random facts about me...</h3>
+
+                <ul>
+                    <li>Certified cat enthusiast &lt;3</li>
+                    <li>Loves ice skating</li>
+                    <li>Occasionally attempts to draw</li>
+                    <li>Knows way too much about octopuses</li>
+                </ul>
+
+                <p class="personal-note-scribble">
+                    Yes, I will tell you octopus facts if you let me c:
+                </p>
+
+                <img class="personal-note-cat"
+                    src="assets/Doodles/cat.png" alt="">
+
+                <img class="personal-note-heart"
+                    src="assets/Doodles/herzlila.png" alt="">
+
+            </aside>
+
+            <figure class="pet-polaroid" id="yuuki-polaroid">
+                <img src="assets/Important/Yuuki.jpg" alt="Yuuki">
+                <figcaption>No thoughts, just Yuuki.</figcaption>
+            </figure>
+
+            <button class="pet-pull-tab"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="yuuki-polaroid"
+                    onclick="this.setAttribute('aria-expanded', this.parentElement.classList.toggle('is-open'))">
+                What's here? ↓
+            </button>
+
+        </div>
 
             </section>
 
@@ -262,7 +367,7 @@
             <p class="footer-label">LIL DOE // END OF FILE</p>
 
             <p class="footer-quote">
-                nothing here is ever really finished.
+                there's probably a cat hidden somewhere in here.
             </p>
 
             <p class="footer-credit">
